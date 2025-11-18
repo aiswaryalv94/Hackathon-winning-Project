@@ -1,0 +1,265 @@
+.home-page {
+  padding: 10px;
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0.8)), /* gradient overlay */
+    url("./assets/VR-background-edited.jpg"); /* your image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.text-gradient {
+  background: linear-gradient(90deg, #4f46e5, #9333ea, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Card Styling */
+.custom-card {
+  border: none;
+  border-radius: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Gradient Button */
+.gradient-btn {
+  background: linear-gradient(90deg, #4f46e5, #9333ea, #ec4899);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.gradient-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Card Images */
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.login-container {
+  height: 625px;
+  width: 1350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: #f4f7f6; */
+  background-image: url('./assets/little-boy-wearing-vr-goggles.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+}
+
+.login-box {
+  background: white;
+  margin-top: 50px;
+  /* color: white; */
+  margin-left: 430px;
+  padding: 30px 50px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #8b8985;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* .form-group input:focus {
+  border-color: #1e5631;
+  box-shadow: 0 0 4px rgba(30, 86, 49, 0.5);
+} */
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #797773;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  /* transition: background 0.3s; */
+}
+
+.login-btn:hover {
+  background: rgb(97, 95, 95);
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: rgb(94, 86, 86);
+
+}
+
+.signup-text a {
+  color: rgb(94, 86, 86);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.register-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: floatIn 0.8s ease-in-out;
+}
+
+@keyframes floatIn {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.register-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2980b9;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.form-group input:focus {
+  border: 1px solid #2980b9;
+  box-shadow: 0 0 8px rgba(41, 128, 185, 0.3);
+}
+
+.register-btn {
+  width: 100%;
+  background: #2980b9;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 0;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+  background: #1e6fa9;
+  box-shadow: 0 8px 20px rgba(41, 128, 185, 0.4);
+  transform: translateY(-3px);
+}
+
+.footer-text {
+  font-size: 13px;
+  margin-top: 15px;
+  color: #555;
+}
+
+.footer-text a {
+  color: #2980b9;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+.about-page {
+  background: linear-gradient(135deg, #1e3a8a, #9333ea, #ec4899);
+  min-height: 100vh;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #4f46e5, #9333ea, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
